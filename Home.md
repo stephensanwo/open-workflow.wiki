@@ -54,7 +54,7 @@ Each of these work steps can be created as simple functions and
 
 
 
-![Flow Image](https://ddxzec2p5v0iq.cloudfront.net/node-designer.png)
+![Node Image](https://github.com/stephensanwo/open-workflow/blob/master/open-workflow/assets/node-designer.png)
 
 ### How it Works
 
