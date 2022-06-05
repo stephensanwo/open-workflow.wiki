@@ -30,7 +30,7 @@ Open Workflow improves the collaboration between business process owners (who ar
 Each of these work steps can be created as simple functions and
               chained together in a workflow that can run on a monthly basis.
 
-![Flow Image](https://ddxzec2p5v0iq.cloudfront.net/flow-studio.png)
+![Flow Image](https://github.com/stephensanwo/open-workflow/blob/master/open-workflow/assets/flow-studio.png)
 
  With Open Workflow, developers can create re-usable functions, and wrap
               them with a simple user interface, where consumers can easily
