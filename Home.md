@@ -30,6 +30,8 @@ Open Workflow improves the collaboration between business process owners (who ar
 Each of these work steps can be created as simple functions and
               chained together in a workflow that can run on a monthly basis.
 
+![Flow Image](https://ddxzec2p5v0iq.cloudfront.net/flow-studio.png)
+
  With Open Workflow, developers can create re-usable functions, and wrap
               them with a simple user interface, where consumers can easily
               provide the variables required by those functions, and chain these
@@ -51,6 +53,9 @@ Each of these work steps can be created as simple functions and
               your own logic.
 
 
+
+![Flow Image](https://ddxzec2p5v0iq.cloudfront.net/node-designer.png)
+
 ### How it Works
 
 Open Workflow is a collection of worfklows that solve an analytics problem or automates a process. The basic unit of a flow is the node and you can have infinite nodes in a flow. Nodes are essentially functions that take an input and generate an output.
@@ -62,14 +67,14 @@ Nodes communicate with each other through the edges. nodes will always run in a 
 
 ### Software Architecture
 
- At a high level the user will interact with Open Workflow
+At a high level the user will interact with Open Workflow
               through the client built in React (TypeScript), with IBM Carbon as
               the design system. The API Gateway that serves API calls from and
               to the client is built in GO, and just serves as a proxy between
               the client and the background processing queues.
 
 
-    For compiling the python code and testing in-browser, I will be
+For compiling the python code and testing in-browser, I will be
               exploring Pyiodie and WASM. This will help in scaling across to
               users, and only sever-based scheduled workflows will require a
               python server environment. This obviously has to be implemented as
@@ -77,7 +82,7 @@ Nodes communicate with each other through the edges. nodes will always run in a 
               main browser thread. There probably could be a feature add-on that
               will support in-browser Go and JavaScript.
 
-              For the backend processing task queues, Its a choce between Apache
+For the backend processing task queues, Its a choce between Apache
               Kafka and Redis, I'm however leaning towards Redis. I intend to
               spin up nodes that have been pre configured with python
               environments. For metadata storage, I will use a PostgreSQL
@@ -85,7 +90,7 @@ Nodes communicate with each other through the edges. nodes will always run in a 
               will continue to write about this journey and why I have decided
               to go for which technologies I use.
 
-      Obviously there is the question of scaling. In-browser compilation
+Obviously there is the question of scaling. In-browser compilation
               with WASM will definitely reduce the load on the python nodes.
               However, Pyiodie and WASM do not support all python libraries yet
               so there has to be python nodes that can be spun up by the users.
